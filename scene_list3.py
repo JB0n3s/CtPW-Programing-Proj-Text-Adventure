@@ -29,7 +29,7 @@ scenes ={
 
     "wakeup": {
         "text": "1wakeup.txt",
-        "image": "cabin.png",
+        "image": "9_dark_cellar.png",
         "music": "",
         "sfx": "",
         "choices":{
@@ -48,7 +48,7 @@ scenes ={
     },
     "cellar": {
         "text": "2cellarlights.txt",
-        "image": "cellar.png",
+        "image": "8_light_cellar.png",
         "music": "",
         "sfx": "",
         "hide_if": {"b": "lantern", "c": "lantern", "e": "crowbar"},
@@ -63,7 +63,7 @@ scenes ={
     },
     "cellar_crowbar": {
         "text": "You walk over and inspect the crates more closely. You notice something long and metallic sticking out. \nYou pull the object out. It's a crowbar that was hidden behind the crates. You take the crowbar and look around the room again.",
-        "image": "cellar.png",
+        "image": "crates_and_basin_light.png",
         "give": "crowbar",
         "music": "",
         "sfx": "",
@@ -79,7 +79,7 @@ scenes ={
     },
     "cellar_ladder": {
         "text": "You climb the ladder and try the trapdoor, but it's locked.\nThere must be a key somewhere.\n\nYou climb back down and turn around.",
-        "image": "cellar.png",
+        "image": "8_light_cellar.png",
         "music": "",
         "sfx": "",
         "hide_if": {"b": "lantern", "c": "lantern", "e": "crowbar"},
@@ -94,7 +94,7 @@ scenes ={
     },
     "cellar_kegs": {
         "text": "In the dim light, you can't see much. You accidentally step into the red liquid.\nAs you move around, you notice that it feels thicker than wine. Your shoes leave a trail behind you.\n\nYou back away and turn around.",
-        "image": "cellar.png",
+        "image": "5_Barrels Dark.png",
         "music": "",
         "sfx": "",
         "hide_if": {"b": "lantern", "c": "lantern", "e": "crowbar"},
@@ -109,7 +109,7 @@ scenes ={
     },
     "cellar_shelf": {
         "text": "You approach the shelf and notice a pack of matches lying on the floor.\nYou pick them up and use them to light the lantern.\n\nWith the lantern lit, you look around the cellar again.",
-        "image": "cellar.png",
+        "image": "3_shelf.png",
         "give": "lantern",
         "music": "",
         "sfx": "",
@@ -125,7 +125,7 @@ scenes ={
     },
     "kegs2": {
         "text": "phase1.if.1.kegs.txt",
-        "image": "kegs2.png",
+        "image": "4_Barrels Light.png",
         "music": "",
         "sfx": "",
         "choices":{
@@ -135,7 +135,7 @@ scenes ={
     },
     "kegs3": {
         "text": "You notice the three kegs on the right are nailed together, so you can't move them individually.",
-        "image": "kegs2.png",
+        "image": "4_Barrels Light.png",
         "music": "",
         "sfx": "",
         "choices":{
@@ -177,7 +177,7 @@ scenes ={
     },
     "takekeys": {
         "text": "phase1.if.3.takekeys.txt",
-        "image": "ladder.png",
+        "image": "8_light_cellar.png",
         "give": "keys",
         "music": "",
         "sfx": "",
@@ -218,7 +218,7 @@ scenes ={
     },
     "livingroom_picture": {
         "text": "You take a closer look at the creepy picture. It's of a man named Krishna.\nHe appears to be staring directly at you. Something about the picture makes you uncomfortable.\n\nYou turn away and look around the living room again.",
-        "image": "livingroom.png",
+        "image": "6.png",
         "music": "",
         "sfx": "",
         "choices":{
@@ -246,7 +246,7 @@ scenes ={
     },
     "livingroom_bookshelf": {
         "text": "You pull out a few books and flip through their pages. The bookshelf contains several titles: Human Anatomy, Active Calculus, Matter & Interactions, Infinite Powers.\nYou aren't sure why someone would have such a specific collection of books in this cabin.\n\nYou turn away and look around the living room again.",
-        "image": "livingroom.png",
+        "image": "bookshelf.png",
         "music": "",
         "sfx": "",
         "choices":{
@@ -274,7 +274,7 @@ scenes ={
     },
     "door": {
         "text": "The door is secured with two separate obstacles: a combination lock and a wooden board.\nYou'll need to find a way to remove each one.",
-        "image": "livingroom.png",
+        "image": "7.png",
         "music": "",
         "sfx": "",
         "hide_if": {"a": "combo_done", "b": "board_off", "c": "lock_tried", "d": ["combo_done", "board_off"]},
@@ -289,7 +289,7 @@ scenes ={
     },
     "door_combo": {
         "text": "You pull out the piece of paper you found in the bedroom and recheck the combination.\nYou enter \"CtPW\" into the combination lock. You hear a click as the lock opens.\nOne lock down, one more to go.\n\nYou look at the door again.",
-        "image": "livingroom.png",
+        "image": "door_unlock.png",
         "give": "combo_done",
         "music": "",
         "sfx": "",
@@ -305,7 +305,7 @@ scenes ={
     },
     "door_board": {
         "text": "You take out the crowbar and position it against the wooden board securing the door. You apply pressure and begin prying it away from the frame.\nAfter a few attempts, the board finally comes loose and falls to the floor. \n\nYou look at the door again.",
-        "image": "livingroom.png",
+        "image": "7.png",
         "give": "board_off",
         "music": "",
         "sfx": "",
@@ -321,7 +321,7 @@ scenes ={
     },
     "door_lock": {
         "text": "You examine the lock and see a key hole. It looks similar to the one securing the cellar trapdoor, but the keys you found earlier don't appear to fit.\nYou'll need to find another way to open it. Maybe the bedroom has what you need.\n\nYou look at the door again.",
-        "image": "livingroom.png",
+        "image": "7.png",
         "give": "lock_tried",
         "music": "",
         "sfx": "",
@@ -371,7 +371,7 @@ scenes ={
     },
     "bedroom_bottles": {
         "text": "You pick up one of the bottles. It smells strongly of alcohol, but it's empty.\n\nYou turn away and look around the bedroom again.",
-        "image": "bedroom.png",
+        "image": "bottles.png",
         "music": "",
         "sfx": "",
         "hide_if": {"e": "combo"},
@@ -386,7 +386,7 @@ scenes ={
     },
     "floorboard": {
         "text": "You notice that one of the floorboards moves slightly when you step on it.\nYou aren't sure what's underneath.",
-        "image": "bedroom.png",
+        "image": "floorboard.png",
         "music": "",
         "sfx": "",
         "choices":{
@@ -420,7 +420,7 @@ scenes ={
     },
     "bedroom_drawer_left": {
         "text": "As you slowly pull the drawer open, a spider suddenly jumps out at you! Startled, you pull your hand back.\nAfter recovering from the scare, you look inside and find a pack of cigarettes.\n\nYou turn away and light one as you look around the bedroom again.",
-        "image": "bedroom.png",
+        "image": "ldrawer.png",
         "music": "",
         "sfx": "",
         "hide_if": {"e": "combo"},
@@ -435,7 +435,7 @@ scenes ={
     },
     "drawer_right": {
         "text": "You open the drawer and find a key and a small piece of paper with a combination written on it: \"CtPW.\" You carefully inspect the piece of paper. The combination appears to be written in an unusual format, but it may be important.\nYou decide to hold onto it in case you find somewhere to use it. You remember seeing a combination lock on the front door. Perhaps this is what it belongs to.\n\nYou put the paper away and look around the bedroom again.",
-        "image": "bedroom.png",
+        "image": "ldrawer (2).png",
         "give": "combo",
         "music": "",
         "sfx": "",
@@ -469,7 +469,7 @@ scenes ={
 
     "finale": {
         "text": "zfinalinteraction.if.txt",
-        "image": "final.png",
+        "image": "open_door.png",
         "music": "",
         "sfx": "",
         "choices":{
